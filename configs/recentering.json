@@ -1,0 +1,1041 @@
+{
+  "methods": [
+    "oe",
+    "mp"
+  ],
+  "warm": {
+    "controller": "restart",
+    "cap_by_gamma": {
+      "0.8": 12000,
+      "0.9": 24000,
+      "0.95": 36000,
+      "0.99": 72000
+    },
+    "acceptance": 0.9,
+    "stall_window_queries": 1000,
+    "nonimproving_windows_after_baseline": 2,
+    "min_relative_improvement": 0.01,
+    "restart_multipliers": [
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.25,
+        1.0
+      ],
+      [
+        1.0,
+        0.25
+      ],
+      [
+        0.25,
+        4.0
+      ],
+      [
+        4.0,
+        0.25
+      ],
+      [
+        0.0625,
+        0.0625
+      ]
+    ],
+    "calibration_eta_multipliers": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "calibration_beta_multipliers": [
+      1.0
+    ],
+    "screen_queries": 1500,
+    "finalists": 1
+  },
+  "evaluation": {
+    "total_queries_per_solve": 52000,
+    "shared_total_budget_checkpoints": [
+      1000,
+      5000,
+      10000,
+      20000,
+      26000,
+      40000,
+      52000,
+      104000
+    ],
+    "policy_total_budget_checkpoints": [],
+    "regular_checkpoint_spacing_queries_approximately": 1000,
+    "q_error_threshold": 0.001
+  },
+  "garnet": {
+    "development_seeds": [
+      7110,
+      7111
+    ],
+    "evaluation_seeds": [
+      7210,
+      7211,
+      7212,
+      7213,
+      7214
+    ]
+  },
+  "refinement": {
+    "eta_multipliers": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "beta_multipliers": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "screen_queries": 2000,
+    "finalists": 2,
+    "warm_initialization": "carry_all",
+    "bellman_initialization": "fresh_reset",
+    "selection": "Calibration mean log max(averaged Q certificate,last Q certificate); finite completed candidates only. Garnet uses disjoint development/evaluation seeds; applications use in-sample calibration on each fixed model."
+  },
+  "prospective_compute": {
+    "maximum_workers": 12,
+    "numerical_library_threads_per_worker": 1,
+    "overall_safety_ceiling_queries": 500000000
+  },
+  "handoff_levels": [
+    "original",
+    "early",
+    "target_seeking"
+  ],
+  "cells": [
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 3,
+      "connectivity": "low",
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B3-g0.8-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 6,
+      "connectivity": "medium",
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B6-g0.8-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 15,
+      "connectivity": "high",
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B15-g0.8-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 3,
+      "connectivity": "low",
+      "gamma": 0.9,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B3-g0.9-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 24000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 6,
+      "connectivity": "medium",
+      "gamma": 0.9,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B6-g0.9-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 24000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 15,
+      "connectivity": "high",
+      "gamma": 0.9,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B15-g0.9-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 24000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 3,
+      "connectivity": "low",
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B3-g0.95-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 6,
+      "connectivity": "medium",
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B6-g0.95-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "garnet",
+      "construction": "iid_uniform_rewards",
+      "states": 30,
+      "actions": 4,
+      "branching": 15,
+      "connectivity": "high",
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "garnet-S30-B15-g0.95-a0.5",
+      "priority_block": "standard_S30",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        7110,
+        7111
+      ],
+      "evaluation_seeds": [
+        7210,
+        7211,
+        7212,
+        7213,
+        7214
+      ],
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.8-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.8-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 1.0,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.8-a1",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.95-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.95-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "machine_replacement",
+      "states": 10,
+      "actions": 2,
+      "reward_scale": 0.05,
+      "construction": "fixed_machine_replacement",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 1.0,
+      "radius": 0.05,
+      "cell_id": "machine_replacement-S10-fixed-g0.95-a1",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.8-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.8-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 1.0,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.8-a1",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.95-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.95-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "portfolio",
+      "states": 15,
+      "actions": 5,
+      "reward_scale": 5.0,
+      "construction": "fixed_portfolio",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 1.0,
+      "radius": 0.05,
+      "cell_id": "portfolio-S15-fixed-g0.95-a1",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.05,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.8-a0.05",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.8-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.8,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.8-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 12000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.05,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.95-a0.05",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.2,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.95-a0.2",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    },
+    {
+      "family": "frozen_lake",
+      "states": 17,
+      "actions": 4,
+      "map": "4x4",
+      "is_slippery": true,
+      "construction": "fixed_frozen_lake",
+      "branching": null,
+      "connectivity": null,
+      "gamma": 0.95,
+      "alpha": 0.5,
+      "radius": 0.05,
+      "cell_id": "frozen_lake-S17-fixed-g0.95-a0.5",
+      "priority_block": "applications",
+      "handoff_levels": [
+        "original",
+        "early",
+        "target_seeking"
+      ],
+      "development_seeds": [
+        0
+      ],
+      "evaluation_seeds": [
+        0
+      ],
+      "calibration_scope": "fixed_model_in_sample",
+      "total_budget": 52000,
+      "warm_cap": 36000,
+      "refinement_screen": 2000,
+      "refinement_confirmation": 12000,
+      "refinement_finalists": 2,
+      "require_temperature_floor": false,
+      "domain_xi": 0.15
+    }
+  ],
+  "counts": {
+    "primary_evaluation_parameter_cases": 63,
+    "primary_evaluation_trajectories_before_deduplication": 378
+  }
+}

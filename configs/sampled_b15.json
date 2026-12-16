@@ -1,0 +1,154 @@
+{
+  "candidates": {
+    "drq": [
+      {
+        "batch_size": 128,
+        "stepsize_scale": 1.0
+      },
+      {
+        "batch_size": 512,
+        "stepsize_scale": 1.0
+      },
+      {
+        "batch_size": 2048,
+        "stepsize_scale": 1.0
+      },
+      {
+        "batch_size": 512,
+        "stepsize_scale": 2.0
+      }
+    ],
+    "stochastic_mp": [
+      {
+        "batch_size": 128,
+        "beta": 1.0,
+        "eta": 0.01
+      },
+      {
+        "batch_size": 128,
+        "beta": 1.0,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 512,
+        "beta": 1.0,
+        "eta": 0.01
+      },
+      {
+        "batch_size": 512,
+        "beta": 1.0,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 2048,
+        "beta": 1.0,
+        "eta": 0.01
+      },
+      {
+        "batch_size": 2048,
+        "beta": 1.0,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 512,
+        "beta": 0.25,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 512,
+        "beta": 4.0,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 512,
+        "beta": 4.0,
+        "eta": 0.08
+      },
+      {
+        "batch_size": 512,
+        "beta": 8.0,
+        "eta": 0.04
+      },
+      {
+        "batch_size": 512,
+        "beta": 8.0,
+        "eta": 0.08
+      }
+    ],
+    "vr_drq": [
+      {
+        "batch_size": 32,
+        "epoch_steps": 8,
+        "reference_batch": 128,
+        "reference_growth": 4,
+        "stepsize_scale": 1.0
+      },
+      {
+        "batch_size": 32,
+        "epoch_steps": 32,
+        "reference_batch": 128,
+        "reference_growth": 4,
+        "stepsize_scale": 1.0
+      },
+      {
+        "batch_size": 32,
+        "epoch_steps": 128,
+        "reference_batch": 128,
+        "reference_growth": 4,
+        "stepsize_scale": 1.0
+      }
+    ]
+  },
+  "case": {
+    "actions": 4,
+    "alpha": 0.5,
+    "branching": 15,
+    "family": "temperature_floor_garnet",
+    "gamma": 0.8,
+    "id": "floor-s30-b15-d0p002",
+    "radius": 0.002,
+    "states": 30
+  },
+  "confirmation_sampling_seeds": [
+    19210,
+    19211
+  ],
+  "development_model_seeds": [
+    1310,
+    1311,
+    1312
+  ],
+  "evaluation_budgets": [
+    4096,
+    16384,
+    65536,
+    262144,
+    1048576
+  ],
+  "evaluation_model_seeds": [
+    1410,
+    1411,
+    1412,
+    1413,
+    1414
+  ],
+  "evaluation_sampling_seeds": [
+    19300,
+    19301,
+    19302,
+    19303,
+    19304
+  ],
+  "schema_version": 1,
+  "screen_budget": 262144,
+  "screen_sampling_seeds": [
+    19200,
+    19201
+  ],
+  "workers": 10,
+  "selected": {
+    "drq": 2,
+    "stochastic_mp": 9,
+    "vr_drq": 0
+  }
+}

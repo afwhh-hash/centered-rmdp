@@ -1,0 +1,12 @@
+{
+  "pilot_seed": 190011,
+  "samples_per_row": 256,
+  "total_samples": 32768,
+  "q_hash": "96b937cbee3bbeaaab87d3dec59db7c82f08b5b53c3909b48ca002ad68e6367e",
+  "policy_hash": "d5f601b3d4e198ee826b512b80b4a7a6402be9a5cd0addf25cc1cc20239c384e",
+  "center_hash": "b4406988b3d20119156907607111c4e65d40b1ca3f1d1f35c2406d3ff2f68e58",
+  "counts_hash": "ed754a4ce3cb9e122c6fc0aeb64af4fd42e4a53620414a7e5e50ef367a40b03f",
+  "snapshot_sha256": "2dcfb21bf9100ba700d47308381e25b68b793b6104e79f5f5405ead4ba199f4a",
+  "initial_q_error": 0.014917606468859312,
+  "initial_policy_loss": 0.0006944186576711697
+}

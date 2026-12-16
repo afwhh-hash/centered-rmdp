@@ -1,0 +1,18 @@
+{
+  "Mirror-Prox": {
+    "batch": 1024,
+    "h": 1.5,
+    "mass_step": 0.03,
+    "q_step": 0.375,
+    "dual_step": 0.8999999999999999
+  },
+  "DR-Q": {
+    "batch": 4096,
+    "scale": 1.0
+  },
+  "VR-DR-Q": {
+    "batch": 128,
+    "epoch_steps": 8,
+    "scale": 1.0
+  }
+}

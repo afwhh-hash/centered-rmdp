@@ -1,0 +1,440 @@
+{
+  "0": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c1-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.0125,
+        "beta": 51.2
+      },
+      "phase_steps": [
+        {
+          "eta": 0.0125,
+          "beta": 51.2
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  },
+  "4": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c1-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.025,
+        "beta": 25.6
+      },
+      "phase_steps": [
+        {
+          "eta": 0.025,
+          "beta": 25.6
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  },
+  "8": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c1-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.0125,
+        "beta": 51.2
+      },
+      "phase_steps": [
+        {
+          "eta": 0.0125,
+          "beta": 51.2
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  },
+  "16": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c1-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.05,
+        "beta": 25.6
+      },
+      "phase_steps": [
+        {
+          "eta": 0.05,
+          "beta": 25.6
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  },
+  "24": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c0-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.025,
+        "beta": 51.2
+      },
+      "phase_steps": [
+        {
+          "eta": 0.025,
+          "beta": 51.2
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  },
+  "32": {
+    "warm": {
+      "normalize_coarse_steps": true,
+      "check_gradient_headroom": false,
+      "stall_window_queries": 200,
+      "restart_step_multipliers": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          2.0
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          2.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "candidate": "c0-l0",
+      "start": "midpoint",
+      "steps": {
+        "eta": 0.05,
+        "beta": 25.6
+      },
+      "phase_steps": [
+        {
+          "eta": 0.05,
+          "beta": 25.6
+        },
+        {
+          "eta": 0.099148,
+          "beta": 3.2
+        },
+        {
+          "eta": 0.00019365,
+          "beta": 204.8
+        }
+      ]
+    },
+    "refiners": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.007745966692414835,
+        "beta": 10.0
+      }
+    },
+    "refiner_fallbacks": {
+      "oe": {
+        "eta": 0.0038729833462074173,
+        "beta": 2.5
+      },
+      "mp": {
+        "eta": 0.0038729833462074173,
+        "beta": 5.0
+      }
+    }
+  }
+}

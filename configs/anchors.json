@@ -1,0 +1,1472 @@
+{
+  "garnet-S30-B3-g0.8-a0.5": {
+    "source_cell": "garnet-S30-low-g0.8-a0.5",
+    "warm": {
+      "eta": 0.02,
+      "beta": 0.32
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.001,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.001,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B6-g0.8-a0.5": {
+    "source_cell": "garnet-S30-medium-g0.8-a0.5",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.04,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.004,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.004,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "bellman_1": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "bellman_5": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "bellman_20": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "bellman_100": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B15-g0.8-a0.5": {
+    "source_cell": "garnet-S30-high-g0.8-a0.5",
+    "warm": {
+      "eta": 0.016,
+      "beta": 0.08
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.004,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.004,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.04,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.004,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B3-g0.9-a0.5": {
+    "source_cell": "garnet-S30-low-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B6-g0.9-a0.5": {
+    "source_cell": "garnet-S30-medium-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_1": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_5": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_20": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_100": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B15-g0.9-a0.5": {
+    "source_cell": "garnet-S30-high-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B3-g0.95-a0.5": {
+    "source_cell": "garnet-S30-low-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B6-g0.95-a0.5": {
+    "source_cell": "garnet-S30-medium-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_1": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_5": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_20": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "bellman_100": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "garnet-S30-B15-g0.95-a0.5": {
+    "source_cell": "garnet-S30-high-g0.95-a0.5",
+    "warm": {
+      "eta": 0.001,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "eta multiplied by min(1,sqrt(30/S)); beta unchanged"
+  },
+  "machine_replacement-S10-fixed-g0.8-a0.2": {
+    "source_cell": "machine_replacement-S10-fixed-g0.8-a0.2",
+    "warm": {
+      "eta": 0.04,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "machine_replacement-S10-fixed-g0.8-a0.5": {
+    "source_cell": "machine_replacement-S10-fixed-g0.8-a0.5",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "machine_replacement-S10-fixed-g0.8-a1": {
+    "source_cell": "machine_replacement-S10-fixed-g0.8-a1",
+    "warm": {
+      "eta": 0.08,
+      "beta": 0.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "machine_replacement-S10-fixed-g0.95-a0.2": {
+    "source_cell": "machine_replacement-S10-fixed-g0.95-a0.2",
+    "warm": {
+      "eta": 0.04,
+      "beta": 0.08
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.001
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "machine_replacement-S10-fixed-g0.95-a0.5": {
+    "source_cell": "machine_replacement-S10-fixed-g0.95-a0.5",
+    "warm": {
+      "eta": 0.016,
+      "beta": 0.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 100.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 100.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "machine_replacement-S10-fixed-g0.95-a1": {
+    "source_cell": "machine_replacement-S10-fixed-g0.95-a1",
+    "warm": {
+      "eta": 0.004,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.001,
+        "beta": 100.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.001,
+          "beta": 100.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.8-a0.2": {
+    "source_cell": "portfolio-S15-fixed-g0.8-a0.2",
+    "warm": {
+      "eta": 0.04,
+      "beta": 0.08
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.00025,
+          "beta": 100.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.8-a0.5": {
+    "source_cell": "portfolio-S15-fixed-g0.8-a0.5",
+    "warm": {
+      "eta": 0.08,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.01,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.8-a1": {
+    "source_cell": "portfolio-S15-fixed-g0.8-a1",
+    "warm": {
+      "eta": 0.02,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.01,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.1,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.01,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.95-a0.2": {
+    "source_cell": "portfolio-S15-fixed-g0.95-a0.2",
+    "warm": {
+      "eta": 0.016,
+      "beta": 0.8
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.00025,
+          "beta": 10.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.95-a0.5": {
+    "source_cell": "portfolio-S15-fixed-g0.95-a0.5",
+    "warm": {
+      "eta": 0.005,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.001,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.001,
+          "beta": 100.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.001,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "portfolio-S15-fixed-g0.95-a1": {
+    "source_cell": "portfolio-S15-fixed-g0.95-a1",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.01,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.8-a0.05": {
+    "source_cell": "frozen_lake-S17-fixed-g0.8-a0.05",
+    "warm": {
+      "eta": 0.04,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 1.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.8-a0.2": {
+    "source_cell": "frozen_lake-S17-fixed-g0.8-a0.2",
+    "warm": {
+      "eta": 0.08,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.0025,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.025,
+          "beta": 1.0
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.8-a0.5": {
+    "source_cell": "frozen_lake-S17-fixed-g0.8-a0.5",
+    "warm": {
+      "eta": 0.16,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 100.0
+      },
+      "mp": {
+        "eta": 0.00025,
+        "beta": 100.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.025,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 100.0
+        },
+        "mp": {
+          "eta": 0.00025,
+          "beta": 100.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.95-a0.05": {
+    "source_cell": "frozen_lake-S17-fixed-g0.95-a0.05",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.0025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.001,
+        "beta": 10.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.001,
+          "beta": 0.1
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.01,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.001,
+          "beta": 10.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.95-a0.2": {
+    "source_cell": "frozen_lake-S17-fixed-g0.95-a0.2",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 10.0
+      },
+      "mp": {
+        "eta": 0.00025,
+        "beta": 100.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.00025,
+          "beta": 100.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  },
+  "frozen_lake-S17-fixed-g0.95-a0.5": {
+    "source_cell": "frozen_lake-S17-fixed-g0.95-a0.5",
+    "warm": {
+      "eta": 0.004,
+      "beta": 3.2
+    },
+    "refinement": {
+      "oe": {
+        "eta": 0.00025,
+        "beta": 100.0
+      },
+      "mp": {
+        "eta": 0.00025,
+        "beta": 100.0
+      }
+    },
+    "by_level": {
+      "original": {
+        "oe": {
+          "eta": 0.0025,
+          "beta": 10.0
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 1.0
+        }
+      },
+      "early": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 0.1
+        },
+        "mp": {
+          "eta": 0.0025,
+          "beta": 10.0
+        }
+      },
+      "target_seeking": {
+        "oe": {
+          "eta": 0.00025,
+          "beta": 100.0
+        },
+        "mp": {
+          "eta": 0.00025,
+          "beta": 100.0
+        }
+      }
+    },
+    "state_scaling": "none; same fixed application model"
+  }
+}
